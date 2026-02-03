@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 3: Chuyển đổi chữ thường sang chữ hoa và ngược lại</title>
+</head>
+<body>
+
+<script>
+    let chu = prompt("nhập chuỗi bất kỳ: ");
+    let mang = chu.split('n');
+
+    for (let i = 0; i < mang.length; i++) {
+        if (mang[i] === mang[i].toUpperCase()) {
+            mang[i] = mang[i].toLowerCase();
+        } else {
+            mang[i] = mang[i].toUpperCase();
+        }
+    }
+    console.log(mang.join(''));
+
+</script>
+
+</body>
+</html>

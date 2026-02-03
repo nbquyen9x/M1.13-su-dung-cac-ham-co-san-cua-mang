@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 2: Chèn dấu "-" giữa các số chẵn</title>
+</head>
+<body>
+
+<script>
+    let so = prompt("hãy nhập dãy số bất kỳ: ");
+    let ketqua = [];
+
+    for (let i = 0; i < so.length; i++) {
+        ketqua.push(so[i]);
+
+        if (so[i] % 2 === 0 && so[i+1] % 2 === 0) {
+            ketqua.push("-");
+        }
+    }
+    console.log(ketqua.join(""));
+</script>
+
+</body>
+</html>
